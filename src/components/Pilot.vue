@@ -8,7 +8,7 @@
       <div class="col"><img src="/faction-logos/msmc.svg"></div>
     </div>
     <div class="body">
-      <div class="add-padding"> Union Administrative RM-4 Pilot Identification Protocol (IDENT) Record
+      <div class="add-padding"> Half-Committee RM-4 Pilot Identification Protocol (IDENT) Record
         {{ pilot.id }} </div>
       <div class="flex-container-rows">
         <div class="row add-padding">

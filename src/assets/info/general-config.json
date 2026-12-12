@@ -2,18 +2,18 @@
   "initialSlug": "001",
   "planetPath": "/planet.webm",
   "animate": true,
-  "defaultTitle": "MSMC |",
-  "icon": "/faction-logos/msmc.svg",
+  "defaultTitle": "HALFCOMM |",
+  "icon": "/faction-logos/ha.svg",
   "header": {
-    "planet": "Heiligtum-6 'Deep Blue'",
-    "year": "5017u",
-    "system": "Heiligtum",
-    "gate": "Rào Cỏ",
-    "ring": "Annamite",
-    "headerTitle": "Mirrorsmoke",
-    "headerSubtitle": "Mercenary Company",
-    "subheaderTitle": "Contract Work",
-    "subheaderSubtitle": "Sierra-Whiskey-Alpha-Golf"
+    "planet": "Gustrell-6 'Deep Blue'",
+    "year": "5016u",
+    "system": "Gustrell",
+    "gate": "N/A",
+    "ring": "Garden",
+    "headerTitle": "Half-Commmittee",
+    "headerSubtitle": "3:16 Mechanized Brigade",
+    "subheaderTitle": "Forward Unto Humanity!",
+    "subheaderSubtitle": "Epsilon-Gamma"
   },
   "pilotSpecialInfo": {}
 }
