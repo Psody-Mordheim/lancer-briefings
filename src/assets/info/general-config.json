@@ -3,7 +3,7 @@
   "planetPath": "/planet.webm",
   "animate": true,
   "defaultTitle": "HALFCOMM |",
-  "icon": "/faction-logos/ha.svg",
+  "icon": "/faction-logos/union.svg",
   "header": {
     "planet": "Gustrell-6 'Deep Blue'",
     "year": "5016u",
@@ -12,8 +12,8 @@
     "ring": "Garden",
     "headerTitle": "Half-Commmittee",
     "headerSubtitle": "3:16 Brigade",
-    "subheaderTitle": "Forward Humanity",
-    "subheaderSubtitle": "Epsilon-Gamma"
+    "subheaderTitle": "Forward Humanity!",
+    "subheaderSubtitle": "Lance Epsilon-Gamma"
   },
   "pilotSpecialInfo": {}
 }
